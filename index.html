@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Niranjan — Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <canvas class="cursor-trail" id="cursorTrail"></canvas>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-line"></div>
+    <div class="loader-text">
+      <span class="loader-name">Welcome</span>
+      <span class="loader-name" style="margin-left: 0.3em;">to</span>
+      <span class="loader-name" style="margin-left: 0.3em;">My</span>
+      <span class="loader-name" style="margin-left: 0.3em;">Portfolio</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+
+    <div class="nav-links">
+      <a href="#skills" class="nav-link" data-text="Skills">Skills</a>
+      <a href="#projects" class="nav-link" data-text="Projects">Projects</a>
+      <a href="#internship" class="nav-link" data-text="Internship">Internship</a>
+      <a href="#certificates" class="nav-link" data-text="Certificates">Certificates</a>
+      <a href="#contact" class="nav-link" data-text="Contact">Contact</a>
+    </div>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">Open to work</span>
+    </div>
+  </nav>
+
+  <!-- ─── SECTION 1: HERO ─── -->
+  <section class="hero" id="hero">
+    <div class="hero-container">
+      <div class="hero-left">
+        <h1 class="hero-name">Niranjan K</h1>
+        <p class="hero-role">Computer Science Engineering Student</p>
+        <p class="hero-desc">Highly motivated Final-year Computer Science Engineering student with strong foundations in Java, Data Structures, and Web Development. Skilled in problem solving and passionate about developing real-world applications.</p>
+        <a href="resume.pdf" class="btn-download-resume" download>Download Resume</a>
+      </div>
+      <div class="hero-right">
+        <div class="hero-photo-placeholder" style="border: none; background: transparent; overflow: hidden; padding: 0; position: relative; border-radius: 12px;">
+          <img src="profile2.jpeg" alt="Niranjan K Profile" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.65); transform-origin: center 35%; transition: transform 0.4s ease;">
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECTION 2: SKILLS ─── -->
+  <section class="craft" id="skills">
+    <div class="craft-inner">
+      <div class="craft-left">
+        <div class="craft-label">
+          <span class="cl-rule"></span>
+          <span class="cl-text">Technical Skills</span>
+        </div>
+        <h2 class="craft-title">Skills that<br/><em>are known</em></h2>
+        <p class="craft-sub">Thinking is the craft; tools are the instruments. Here are the technologies I've sharpened along the way.</p>
+      </div>
+      <div class="craft-right">
+        <div class="craft-inventory">
+
+          <div class="ci-group">
+            <span class="ci-category">Programming Languages</span>
+            <div class="ci-items">
+              <span class="ci-item ci-item-primary">Java (Core)</span>
+              <span class="ci-item">Python</span>
+              <span class="ci-item">C (Basics)</span>
+            </div>
+          </div>
+
+          <div class="ci-group">
+            <span class="ci-category">Web Technologies</span>
+            <div class="ci-items">
+              <span class="ci-item ci-item-primary">HTML · CSS · JS</span>
+              <span class="ci-item ci-item-primary">React</span>
+              <span class="ci-item">Spring Boot</span>
+              <span class="ci-item">MySQL</span>
+            </div>
+          </div>
+
+          <div class="ci-group">
+            <span class="ci-category">Concepts</span>
+            <div class="ci-items">
+              <span class="ci-item ci-item-primary">Data Structures</span>
+              <span class="ci-item">OOP</span>
+              <span class="ci-item">Basic DBMS</span>
+            </div>
+          </div>
+
+          <div class="ci-group">
+            <span class="ci-category">Languages</span>
+            <div class="ci-items">
+              <span class="ci-item">English</span>
+              <span class="ci-item">Tamil</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Large ambient craft words -->
+    <!-- <div class="craft-ambient">
+      <span>DESIGN</span>
+      <span>·</span>
+      <span>ENGINEER</span>
+      <span>·</span>
+      <span>SHIP</span>
+    </div> -->
+  </section>
+
+  <!-- ─── SECTION 3: PROJECTS ─── -->
+  <section class="work" id="projects">
+    <div class="work-header">
+      <h2 class="work-title">Projects<br/><em>I've Worked On</em></h2>
+      <div class="work-header-right">
+        <span class="wh-count">03 Projects</span>
+        <div class="wh-drag-hint">
+          <span class="drag-arrow">←</span>
+          <span>Drag to explore</span>
+          <span class="drag-arrow">→</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-track-wrap" id="workTrack">
+      <div class="work-track">
+
+        <!-- Project 01 -->
+        <article class="project-card" data-index="01">
+          <div class="pc-top">
+            <span class="pc-num">01</span>
+            <span class="pc-tag">IoT · Hardware · Sensors</span>
+          </div>
+
+          <div class="pc-bottom">
+            <h3 class="pc-title">Smart Plant<br/>Care System - IoT</h3>
+            <p class="pc-desc">An automated IoT system designed to monitor and care for plants using real-time sensor data.</p>
+            <div class="pc-meta">
+              <span class="pm-tech">Arduino</span>
+              <span class="pm-tech">DHT11</span>
+              <span class="pm-tech">Moisture Sensor</span>
+            </div>
+            <!-- <a href="#" class="pc-cta">
+              <span>View Project</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a> -->
+          </div>
+        </article>
+
+        <!-- Project 02 -->
+        <article class="project-card" data-index="02">
+          <div class="pc-top">
+            <span class="pc-num">02</span>
+            <span class="pc-tag">Mobile · React · Hardware</span>
+          </div>
+
+          <div class="pc-bottom">
+            <h3 class="pc-title">Resilient Communication<br/>System</h3>
+            <p class="pc-desc">A robust communication system for disaster response, integrating hardware components with a mobile app interface.</p>
+            <div class="pc-meta">
+              <span class="pm-tech">Arduino IDE</span>
+              <span class="pm-tech">React Native</span>
+              <span class="pm-tech">ESP32</span>
+            </div>
+            <!-- <a href="#" class="pc-cta">
+              <span>View Project</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a> -->
+          </div>
+        </article>
+
+        <!-- Project 03 -->
+        <article class="project-card" data-index="03">
+          <div class="pc-top">
+            <span class="pc-num">03</span>
+            <span class="pc-tag">AI · Chrome Extension · Voice</span>
+          </div>
+
+          <div class="pc-bottom">
+            <h3 class="pc-title">Voice-Controlled AI<br/>Browser Companion</h3>
+            <p class="pc-desc">Built a voice-enabled AI Chrome extension that converts real-time speech and webpage context into automated browser actions for accessible web navigation.</p>
+            <div class="pc-meta">
+              <span class="pm-tech">AI</span>
+              <span class="pm-tech">Speech</span>
+              <span class="pm-tech">Chrome API</span>
+            </div>
+            <!-- <a href="#" class="pc-cta">
+              <span>View Project</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a> -->
+          </div>
+        </article>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECTION 4: INTERNSHIP ─── -->
+  <section class="internship-section" id="internship">
+    <div class="section-container">
+      <div class="section-label">
+        <span class="sl-rule"></span>
+        <span class="sl-text">Internship</span>
+      </div>
+      <h2 class="section-title">Internship</h2>
+      <div class="internship-content">
+        <div class="internship-card">
+          <h3 class="internship-role">Generative AI Intern</h3>
+          <p class="internship-company">GATEWAYSOFTWARE SOLUTIONS</p>
+          <p class="internship-desc">Completed a 15-days internship focused on Generative AI, Large Language Models (LLMs), and prototyping concepts. Gained foundational knowledge of AI technologies, their real-world applications, and a conceptual understanding of YouTube Sentiment Analysis, along with exposure to industry practices and emerging AI trends.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECTION 5: CERTIFICATES ─── -->
+  <section class="certificates-section" id="certificates">
+    <div class="section-container">
+      <div class="section-label">
+        <span class="sl-rule"></span>
+        <span class="sl-text">Achievements</span>
+      </div>
+      <h2 class="section-title">Certificates</h2>
+      <div class="certificates-grid">
+        <!-- Certificate 1 -->
+        <div class="certificate-card">
+          <div class="certificate-image-placeholder" style="border: none; background: transparent; overflow: hidden; padding: 0;">
+            <iframe src="Cloud%20Computing.pdf#toolbar=0&navpanes=0&scrollbar=0&page=1&view=Fit" width="100%" height="100%" style="border: none; border-radius: 8px; display: block; pointer-events: none; transform: scale(1.02); transform-origin: center;" scrolling="no" title="NPTEL Cloud Computing Certificate"></iframe>
+          </div>
+          <div class="certificate-info">
+            <h3 class="certificate-name">NPTEL - Cloud Computing</h3>
+            <p class="certificate-desc">Completed certification covering the fundamentals of Cloud Computing and Introduction to IoT.</p>
+          </div>
+        </div>
+        <!-- Certificate 2 -->
+        <div class="certificate-card">
+          <div class="certificate-image-placeholder" style="border: none; background: transparent; overflow: hidden; padding: 0;">
+            <iframe src="ICT%20Certificate.pdf#toolbar=0&navpanes=0&scrollbar=0&page=1&view=Fit" width="100%" height="100%" style="border: none; border-radius: 8px; display: block; pointer-events: none; transform: scale(1.02); transform-origin: center;" scrolling="no" title="ICT Learnathon Certificate"></iframe>
+          </div>
+          <div class="certificate-info">
+            <h3 class="certificate-name">Learnathon, ICT Academy</h3>
+            <p class="certificate-desc">Participated and completed the Learnathon conducted by ICT Academy.</p>
+          </div>
+        </div>
+
+        <!-- Certificate 3 -->
+        <div class="certificate-card">
+          <div class="certificate-image-placeholder" style="border: none; background: transparent; overflow: hidden; padding: 0; position: relative;">
+            <iframe src="Internship%20Certificate.pdf#toolbar=0&navpanes=0&scrollbar=0&page=1&view=Fit" style="width: calc(100% + 30px); height: calc(100% + 30px); margin: -15px; border: none; display: block; pointer-events: none;" scrolling="no" title="Internship Certificate"></iframe>
+          </div>
+          <div class="certificate-info">
+            <h3 class="certificate-name">Gen AI, LLMs and Prototyping</h3>
+            <p class="certificate-desc">Gained conceptual knowledge in building applications using Large Language Models.</p>
+          </div>
+        </div>
+        <!-- Certificate 4 -->
+        <div class="certificate-card">
+          <div class="certificate-image-placeholder" style="border: none; background: transparent; overflow: hidden; padding: 0; position: relative;">
+            <iframe src="CertificateOfCompletion_Web%20Programming%20Foundations.pdf#toolbar=0&navpanes=0&scrollbar=0&page=1&view=Fit" style="width: calc(100% + 30px); height: calc(100% + 30px); margin: -15px; border: none; display: block; pointer-events: none;" scrolling="no" title="LinkedIn Learning Certificate"></iframe>
+          </div>
+          <div class="certificate-info">
+            <h3 class="certificate-name">LinkedIn Learning</h3>
+            <p class="certificate-desc">Completed various technical and professional courses on LinkedIn Learning.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECTION 6: CONTACT ─── -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-label">
+        <span class="conl-rule"></span>
+        <span class="conl-text">Contact</span>
+      </div>
+
+      <h2 class="contact-headline">
+       Dindigul,<em>Tamil Nadu.</em>
+      </h2>
+
+      <div class="contact-body">
+        <div class="contact-left">
+          <p class="contact-copy">
+            I'm actively looking for FullStack internships and full-time roles. If you're building something ambitious and care about craft as much as I do — let's talk.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:niranjankali746@gmail.com" class="con-link">
+              <span class="con-link-label">Email</span>
+              <span class="con-link-value">niranjankali746@gmail.com</span>
+            </a>
+            <a href="https://github.com/Niranjan123-K" target="_blank" class="con-link">
+              <span class="con-link-label">GitHub</span>
+              <span class="con-link-value">Niranjan123-K</span>
+            </a>
+            <a href="https://linkedin.com/in/NIRANJAN%20K" target="_blank" class="con-link">
+              <span class="con-link-label">LinkedIn</span>
+              <span class="con-link-value">NIRANJAN K</span>
+            </a>
+            <a href="https://leetcode.com/Niranjan_3/" target="_blank" class="con-link">
+              <span class="con-link-label">LeetCode</span>
+              <span class="con-link-value">Niranjan_3</span>
+            </a>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+
+    <!-- <footer class="footer">
+      <span class="footer-copy">© 2025 Niranjan. Handcrafted in Tamil Nadu.</span>
+      <span class="footer-mark">NR</span>
+    </footer> -->
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
